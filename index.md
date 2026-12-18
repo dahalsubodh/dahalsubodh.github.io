@@ -6,10 +6,6 @@ title: Home
 <!-- ================= Current Focus  ================= -->
 <section class="mission">
   <h2 class="section-title">Active research and collaboration</h2>
-  <span class="status-badge">
-    <span class="status-dot"></span>
-    Active 
-  </span>
   <div class="in-progress-grid">
     <article class="progress-card" data-status="● Research &amp; Practice">
       <h3>Academic Integrity in the AI Era</h3>

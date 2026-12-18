@@ -883,7 +883,7 @@ section > *:not(.container) {
 
 .edu-entry {
   display: grid;
-  grid-template-columns: max-content 1fr;
+  grid-template-columns: minmax(0, 1fr) max-content;
   gap: 0.75rem;
   row-gap: 0;
   padding: 1.75rem 0;

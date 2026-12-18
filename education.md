@@ -3,17 +3,12 @@ title: Education
 layout: default
 ---
 
-<span class="status-badge static">
-  <span class="status-dot"></span>
-  Academic Formation
-</span>
 <h2 class="section-title">Education</h2>
 Grounded in international development, mixed-methods research, and management with applied work spanning educational technology, governance, and field research.
 <hr style="border:none; border-top:0.2px solid var(--color-border); margin: 2rem 0;">
 
 <!-- ================= M.A. ================= -->
 <div class="edu-entry">
-  <div class="edu-year">Nov 2025</div>
   <div>
     <h3 class="edu-degree">M.A. International Cooperation & Development</h3>
     <div class="edu-institution">MU Institute of Cooperation & Development · Mid-West University, Nepal</div>
@@ -36,11 +31,11 @@ Grounded in international development, mixed-methods research, and management wi
       "My master's program deepened my interest in educational development and strengthened my understanding of how technology serves as a cornerstone for advancing education."
     </blockquote>
   </div>
+  <div class="edu-year">Nov 2025</div>
 </div>
 
 <!-- ================= B.B.A. ================= -->
 <div class="edu-entry">
-  <div class="edu-year">Feb 2019</div>
   <div>
     <h3 class="edu-degree">Bachelor of Business Administration (Finance)</h3>
     <div class="edu-institution">Bhaktapur Multiple Campus · Tribhuvan University, Nepal</div>
@@ -51,6 +46,7 @@ Grounded in international development, mixed-methods research, and management wi
       <li>Extracurricular: Coached girls' basketball team for one season as Team Coach.</li>
     </ul>
   </div>
+  <div class="edu-year">Feb 2019</div>
 </div>
 
 <!-- ================= COMPETENCIES ================= -->
@@ -63,14 +59,6 @@ Grounded in international development, mixed-methods research, and management wi
   <div class="progress-card" data-status="Research Design">
     <h3>Mixed-Methods</h3>
     <p>Convergent parallel designs; integration of quantitative statistical analysis with thematic qualitative coding; KAP studies; policy analysis.</p>
-  </div>
-  <div class="progress-card" data-status="Qualitative Methods">
-    <h3>Qualitative Inquiry</h3>
-    <p>Semi-structured interviews; focus group discussions; thematic analysis; scoping reviews; stakeholder mapping; key informant interviews.</p>
-  </div>
-  <div class="progress-card" data-status="Quantitative Tools">
-    <h3>Quantitative Analysis</h3>
-    <p>SPSS; descriptive statistics; cross-tabulation; correlation analysis; survey design; data visualisation; Excel-based reporting.</p>
   </div>
   <div class="progress-card" data-status="Communication & Outreach">
     <h3>Research Communication</h3>
