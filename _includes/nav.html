@@ -11,13 +11,13 @@
     </div>
     
     <div class="nav-links" id="nav-links">
-      <a class="nav-link" href="/">Home</a>
+      <a class="nav-link{% if page.url == '/' or page.url contains 'index' %} active{% endif %}" href="/" {% if page.url == '/' or page.url contains 'index' %}aria-current="page"{% endif %}>Home</a>
       <a class="nav-link" href="/assets/CV-Subodh-dahal-v2032026.pdf">CV</a>
-      <a class="nav-link" href="/research">Research</a>
-      <a class="nav-link" href="/projects">Projects</a>
-      <a class="nav-link" href="/education">Education</a>
-      <a class="nav-link" href="/publications">Publications</a>
-      <a class="nav-link" href="/contact">Contact</a>
+      <a class="nav-link{% if page.url contains 'research' %} active{% endif %}" href="/research" {% if page.url contains 'research' %}aria-current="page"{% endif %}>Research</a>
+      <a class="nav-link{% if page.url contains 'projects' %} active{% endif %}" href="/projects" {% if page.url contains 'projects' %}aria-current="page"{% endif %}>Projects</a>
+      <a class="nav-link{% if page.url contains 'education' %} active{% endif %}" href="/education" {% if page.url contains 'education' %}aria-current="page"{% endif %}>Education</a>
+      <a class="nav-link{% if page.url contains 'publications' %} active{% endif %}" href="/publications" {% if page.url contains 'publications' %}aria-current="page"{% endif %}>Publications</a>
+      <a class="nav-link{% if page.url contains 'contact' %} active{% endif %}" href="/contact" {% if page.url contains 'contact' %}aria-current="page"{% endif %}>Contact</a>
     </div>
 
   </div>

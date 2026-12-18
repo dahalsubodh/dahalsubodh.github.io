@@ -4,7 +4,6 @@ layout: default
 ---
 
 <h2 class="section-title">Publications & Presentations</h2>
-<p style="color: var(--color-text-muted); font-size:0.97rem; max-width:620px; margin-bottom:2rem; line-height:1.8;">
 <!-- ================= JOURNAL ================= -->
 <div class="section-label">Peer-Reviewed Publication</div>
 <div class="pub-item">
@@ -19,8 +18,6 @@ layout: default
   <div class="pub-meta">Ratala, D. P. J., Rai, S. C., <strong>Dahal, S.</strong>, & Niraula, B. · Asian Social Science, 19(4) · 2023</div>
   <p class="pub-desc">Co-author — contributed to data collection, qualitative analysis, and manuscript drafting. Examines four school nutrition program models and factors affecting sustainability in low-resource settings.</p>
 </div>
-
----
 
 <!-- ================= CONFERENCES ================= -->
 <div class="section-label">Conference Presentations & Workshops</div>
@@ -92,8 +89,6 @@ layout: default
     <a href="https://docs.google.com/presentation/d/1Yu9vq1ri32rrpsYuRa5GMff4qMipImarOQKmaplfZsY/edit?usp=sharing" target="_blank" rel="noopener" style="font-size:0.8rem; font-weight:700; color:var(--color-primary);">View Presentation ↗</a>
   </p>
 </div>
-
----
 
 <!-- ================= OTHER CONTRIBUTIONS ================= -->
 <div class="section-label">Other contributions</div>

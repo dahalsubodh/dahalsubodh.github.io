@@ -211,7 +211,7 @@ p, ul {
 /* ================= HERO SECTION ================= */
 .hero {
   background-color: var(--color-background);
-  padding: 0 0 48px;
+  padding: 2px 0 16px;
 }
 
 .hero-container {
@@ -815,6 +815,14 @@ section > *:not(.container) {
   font-size: 16px;
 }
 
+.markdown-content a[href^="http"]::after {
+  content: "\1F310";
+  margin-left: .2em;
+  font-size: .72em;
+  vertical-align: super;
+  text-decoration: none;
+}
+
 .markdown-content code { font-family: ui-monospace, Menlo, monospace; font-size: .9em; background: var(--color-soft-accent); padding: .1em .35em; border-radius: 3px; }
 .markdown-content pre { background: var(--color-soft-accent); padding: 1rem; overflow-x: auto; border-radius: 4px; border: 1px solid var(--color-border); }
 .markdown-content table { width: 100%; border-collapse: collapse; }
@@ -899,6 +907,11 @@ section > *:not(.container) {
   padding-top: 0;
   margin-top: 0;
   text-align: right;
+}
+
+.project-status {
+  margin-bottom: .5rem;
+  text-align: left;
 }
 
 .edu-degree {

@@ -4,39 +4,35 @@ layout: default
 ---
 
 <h2 class="section-title">Projects Conducted</h2>
-<p style="color: var(--color-text-muted); font-size:0.97rem; max-width:100%; margin-bottom:2rem; line-height:1.8;">
 
 <!-- ================= PROJECT 1 ================= -->
 <div class="edu-entry">
-  <div class="edu-year">Submitted for review</div>
   <div>
+    <div class="edu-year project-status">Submitted for review</div>
     <h3 class="edu-degree">3P (Person-Process-Product)Framework</h3>
-    <div class="edu-institution">Researcher &amp; EdTech Consultant ·  target="_blank" rel="noopener noreferrer">Process Feedback</a></div>
+    <div class="edu-institution">Researcher &amp; EdTech Consultant · <a href="https://processfeedback.org" target="_blank" rel="noopener noreferrer">Process Feedback</a></div>
     <div class="thesis-box">
       <div class="tb-label">Scope &amp; Focus</div>
-      <p>The Person-Process-Product (3P) Framework explores  academic integrity tools through three dimenstion. It highlights the limitations of relying on a single method, such as proctoring, AI detection, or process tracking, to establish academic integrity. The framework also provides a basis for evaluating existing tools and guiding the development of integrated approaches to support authentic learning./li>
-      </ul>
+      <p>The Person-Process-Product (3P) Framework explores  academic integrity tools through three dimenstion. It highlights the limitations of relying on a single method, such as proctoring, AI detection, or process tracking, to establish academic integrity. The framework also provides a basis for evaluating existing tools and guiding the development of integrated approaches to support authentic learning.</p>
     </div>
   </div>
 </div>
 
 <!-- ================= PROJECT 2 ================= -->
 <div class="edu-entry">
-  <div class="edu-year">Submitted for review</div>
   <div>
+    <div class="edu-year project-status">Submitted for review</div>
     <h3 class="edu-degree">Status of ICT in Schools</h3>
     <div class="edu-institution">Researcher · Assessor · Gokarneshwor Municipality</div>
     <div class="thesis-box">
       <div class="tb-label">Scope &amp; Focus</div>
-      <p>This study assessed ICT status and needs across 14 public schools in Gokarneshwor Municipality to establish a baseline for teacher training and inform local education planning. Using school surveys, interviews, and observations, it examined ICT infrastructure, access, and classroom use. The findings provided insights into how schools integrate technology, the challenges they face, and the gaps in teacher capacity. The assessment also informed the design of ICT capacity-building interventions and contributed to broader discussions on EdTech adoption and education policy.</li>
-      </ul>
+      <p>This study assessed ICT status and needs across 14 public schools in Gokarneshwor Municipality to establish a baseline for teacher training and inform local education planning. Using school surveys, interviews, and observations, it examined ICT infrastructure, access, and classroom use. The findings provided insights into how schools integrate technology, the challenges they face, and the gaps in teacher capacity. The assessment also informed the design of ICT capacity-building interventions and contributed to broader discussions on EdTech adoption and education policy.</p>
     </div>
   </div>
 </div>
 
 <!-- ================= PROJECT 3 ================= -->
 <div class="edu-entry">
-  <div class="edu-year">Nov 2024 –<br>Feb 2025</div>
   <div>
     <h3 class="edu-degree">Own Source Revenue of Lumbini Province</h3>
     <div class="edu-institution">Research Associate · Supervised by: <a href="https://np.linkedin.com/in/sushant-vaidik" target="_blank" rel="noopener noreferrer">Economist and Policy Expert</a></div>
@@ -57,11 +53,11 @@ layout: default
       </ul>
     </div>
   </div>
+  <div class="edu-year">Nov 2024 –<br>Feb 2025</div>
 </div>
 
 <!-- ================= PROJECT 4 ================= -->
 <div class="edu-entry">
-  <div class="edu-year">2025<br>M.A. Thesis</div>
   <div>
     <h3 class="edu-degree">Assessment of Teachers' TPACK for E-Learning</h3>
     <div class="edu-institution">Principal Researcher · Mid-West University, Nepal</div>
@@ -81,11 +77,11 @@ layout: default
       </ul>
     </div>
   </div>
+  <div class="edu-year">2025<br>M.A. Thesis</div>
 </div>
 
 <!-- ================= PROJECT 5 ================= -->
 <div class="edu-entry">
-  <div class="edu-year">2025<br>M.A. Project</div>
   <div>
     <h3 class="edu-degree">Climate Programs Under Pandemic Recovery</h3>
     <div class="edu-institution">Project Work · M.A. Program · Mid-West University</div>
@@ -105,4 +101,5 @@ layout: default
       </ul>
     </div>
   </div>
+  <div class="edu-year">2025<br>M.A. Project</div>
 </div>
