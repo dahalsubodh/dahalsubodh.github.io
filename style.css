@@ -275,7 +275,10 @@ p, ul {
 }
 
 .hero-subtitle {
-  display: inline-block;
+  display: flex;
+  flex: 1 1 260px;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
   font-size: .85rem;
   font-weight: 600;
   color: var(--color-muted, var(--color-text-muted));
@@ -284,6 +287,10 @@ p, ul {
   border: none;
   background: none;
   margin: 0;
+}
+
+.hero-subtitle span {
+  white-space: nowrap;
 }
 
 .hero-description {
