@@ -3,25 +3,9 @@ title: Research
 layout: default
 ---
 
-<span class="status-badge static">
-  <span class="status-dot"></span>
-  Research Trajectory
-</span>
-
 <h2 class="section-title">From Educational Technology to Learning Integrity</h2>
 <p style="color: var(--color-text-muted); font-size:0.97rem; max-width:620px; margin-bottom:2rem; line-height:1.8;">
-  A narrative of how field-based research in EdTech integration evolved into a focused inquiry on learning integrity, process evidence, and generative AI.
-</p>
-
----
-
-<!-- ================= NARRATIVE INTRO ================= -->
-<div class="thesis-box" style="border-left-color: var(--color-primary); margin-bottom:2rem;">
-  <div class="tb-label">Research Origin</div>
-  <p>While researching educational technology and teachers' ICT integration, I observed that access and outcomes did not necessarily reflect meaningful learning. This led me to question how learning is evaluated — and shifted my focus to learning integrity. I began prioritizing evidence that captures how students learn, engage, and demonstrate understanding throughout the learning process.</p>
-</div>
-
----
+ My research on educational technology and teachers' ICT integration led me to question whether access to technology and learning outcomes alone reflect how students learn. This shifted my focus towards learning integrity and the need to examine how students engage, develop understanding, and demonstrate their learning throughout the process.
 
 <!-- ================= SECTION 1 ================= -->
 <h3>Foundations in Educational Technology</h3>
@@ -69,20 +53,6 @@ This led to my growing interest in learning integrity — specifically, whether 
 <div class="thesis-box">
   <div class="tb-label">3P Framework</div>
   <p>My recent research proposes a <strong>3P Framework (Person, Process, Product)</strong> for academic integrity. This framework suggests that educational tools need to address all three dimensions to support fair academic integrity decisions and enhance student learning.</p>
-</div>
-
-<div class="in-progress-grid" style="margin-top:1.25rem;">
-  <div class="progress-card" data-status="● Dimension 01">
-    <h4>Person</h4>
-    <p>Verifying that the work genuinely reflects the learner's own understanding and effort.</p>
-  </div>
-  <div class="progress-card" data-status="● Dimension 02">
-    <h4>Process</h4>
-    <p>Making the learning journey visible — capturing drafts, revisions, and engagement over time.</p>
-  </div>
-  <div class="progress-card" data-status="● Dimension 03">
-    <h4>Product</h4>
-    <p>Evaluating the final output in the context of the process and person behind it.</p>
   </div>
 </div>
 

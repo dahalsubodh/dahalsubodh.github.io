@@ -4,9 +4,6 @@ layout: default
 ---
 
 <h2 class="section-title">Education</h2>
-Grounded in international development, mixed-methods research, and management with applied work spanning educational technology, governance, and field research.
-<hr style="border:none; border-top:0.2px solid var(--color-border); margin: 2rem 0;">
-
 <!-- ================= M.A. ================= -->
 <div class="edu-entry">
   <div>
@@ -50,10 +47,6 @@ Grounded in international development, mixed-methods research, and management wi
 </div>
 
 <!-- ================= COMPETENCIES ================= -->
-<span class="status-badge">
-  <span class="status-dot"></span>
-  Methods & Tools
-</span>
 <h2 class="section-title">Research Competencies</h2>
 <div class="in-progress-grid" style="margin-top:1.5rem;">
   <div class="progress-card" data-status="Research Design">

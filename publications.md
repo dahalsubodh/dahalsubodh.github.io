@@ -3,24 +3,13 @@ title: Publications
 layout: default
 ---
 
-<span class="status-badge static">
-  <span class="status-dot"></span>
-  Scholarly Output
-</span>
-
 <h2 class="section-title">Publications & Presentations</h2>
 <p style="color: var(--color-text-muted); font-size:0.97rem; max-width:620px; margin-bottom:2rem; line-height:1.8;">
-  A record of peer-reviewed scholarship, conference presentations, and workshops — spanning academic integrity, educational technology, and learning design.
-</p>
-
----
-
 <!-- ================= JOURNAL ================= -->
 <div class="section-label">Peer-Reviewed Publication</div>
 <div class="pub-item">
   <div class="pub-header">
     <div class="pub-number">J–01</div>
-    <span class="pub-type-tag journal">Journal Article</span>
   </div>
   <div class="pub-title">
     <a href="https://ccsenet.org/journal/index.php/ass/article/view/0/48995" target="_blank" rel="noopener">

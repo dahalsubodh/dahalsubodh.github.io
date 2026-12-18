@@ -34,11 +34,7 @@
 
   <!-- ================= HERO (HOMEPAGE ONLY) ================= -->
   {% if page.url == "/" or page.url == "/index.html" %}
-    <section class="hero">
-      <div class="container hero-container">
-        {% include hero.html %}
-      </div>
-    </section>
+    {% include hero.html %}
   {% endif %}
 
   <!-- ================= PAGE CONTENT ================= -->

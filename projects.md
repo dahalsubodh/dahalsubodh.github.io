@@ -3,36 +3,18 @@ title: Projects
 layout: default
 ---
 
-<span class="status-badge static">
-  <span class="status-dot"></span>
-  Research & Practice
-</span>
-
 <h2 class="section-title">Projects Conducted</h2>
 <p style="color: var(--color-text-muted); font-size:0.97rem; max-width:100%; margin-bottom:2rem; line-height:1.8;">
-A record of research, assessment, and consultancy projects spanning educational technology, academic integrity, and development policy.
-</p>
 
 <!-- ================= PROJECT 1 ================= -->
 <div class="edu-entry">
-  <div class="edu-year">Ongoing</div>
+  <div class="edu-year">Submitted for review</div>
   <div>
-    <h3 class="edu-degree">EdTech Tools &amp; Academic Integrity Scoping Review</h3>
-    <div class="edu-institution">Research &amp; Communication Consultant · <a href="www.processfeedback.org" target="_blank" rel="noopener noreferrer">Process Feedback</a></div>
+    <h3 class="edu-degree">3P (Person-Process-Product)Framework</h3>
+    <div class="edu-institution">Researcher &amp; EdTech Consultant ·  target="_blank" rel="noopener noreferrer">Process Feedback</a></div>
     <div class="thesis-box">
       <div class="tb-label">Scope &amp; Focus</div>
-      <p>A scoping review examining how current educational technology tools address academic integrity — identifying whether EdTech tools adopt preventive, punitive, or educative approaches to uphold academic integrity.</p>
-    </div>
-    <div class="thesis-box" style="border-left-color: var(--color-green); margin-top:0.75rem;">
-      <div class="tb-label" style="color:var(--color-green);">Methods</div>
-      <p>Scoping review of tools and strategies for promoting academic integrity.</p>
-    </div>
-    <div class="thesis-box" style="border-left-color: #4a90b8; margin-top:0.75rem;">
-      <div class="tb-label" style="color:#4a90b8;">Lessons Learnt</div>
-      <ul class="entry-highlights" style="margin-top:0.25rem;">
-        <li>Tools and strategies are sporadic and lacks evidence to identify leaners, their learning method and outcome produced.</li>
-        <li>The detection tool and approach are ineffective to ensure if the outcome is produced by human or outsourced.</li>
-        <li>Limited tools focus on making learning steps visible including brainstorming, drafting, revising, and human-AI collaborations.</li>
+      <p>The Person-Process-Product (3P) Framework explores  academic integrity tools through three dimenstion. It highlights the limitations of relying on a single method, such as proctoring, AI detection, or process tracking, to establish academic integrity. The framework also provides a basis for evaluating existing tools and guiding the development of integrated approaches to support authentic learning./li>
       </ul>
     </div>
   </div>
@@ -40,24 +22,13 @@ A record of research, assessment, and consultancy projects spanning educational 
 
 <!-- ================= PROJECT 2 ================= -->
 <div class="edu-entry">
-  <div class="edu-year">2025<br>Completed</div>
+  <div class="edu-year">Submitted for review</div>
   <div>
     <h3 class="edu-degree">Status of ICT in Schools</h3>
     <div class="edu-institution">Researcher · Assessor · Gokarneshwor Municipality</div>
     <div class="thesis-box">
       <div class="tb-label">Scope &amp; Focus</div>
-      <p>ICT status and needs assessment across 14 public schools of Gokarneshwor Municipality — collecting baseline data to plan teacher ICT workshops and provide recommendations to local education authorities.</p>
-    </div>
-    <div class="thesis-box" style="border-left-color: var(--color-green); margin-top:0.75rem;">
-      <div class="tb-label" style="color:var(--color-green);">Methods</div>
-      <p>School surveys, interviews, and observational assessment of ICT infrastructure and usage.</p>
-    </div>
-    <div class="thesis-box" style="border-left-color: #4a90b8; margin-top:0.75rem;">
-      <div class="tb-label" style="color:#4a90b8;">Lessons Learnt</div>
-      <ul class="entry-highlights" style="margin-top:0.25rem;">
-        <li>Understanding of how technology is integrated in classrooms and challenges schools face.</li>
-        <li>Groundwork for ICT capacity-building interventions.</li>
-        <li>Data informed broader research and policy discussions around EdTech adoption.</li>
+      <p>This study assessed ICT status and needs across 14 public schools in Gokarneshwor Municipality to establish a baseline for teacher training and inform local education planning. Using school surveys, interviews, and observations, it examined ICT infrastructure, access, and classroom use. The findings provided insights into how schools integrate technology, the challenges they face, and the gaps in teacher capacity. The assessment also informed the design of ICT capacity-building interventions and contributed to broader discussions on EdTech adoption and education policy.</li>
       </ul>
     </div>
   </div>

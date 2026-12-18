@@ -3,11 +3,6 @@ title: Contact
 layout: default
 ---
 
-<span class="status-badge">
-  <span class="status-dot"></span>
-  Open to Collaboration
-</span>
-
 <h2 class="section-title">Get in Touch</h2>
 <p style="color: var(--color-text-muted); font-size:0.97rem; max-width:620px; margin-bottom:2rem; line-height:1.8;">
   Open to research collaborations, academic discussions, EdTech consultancy, and policy conversations. Feel free to reach out.
