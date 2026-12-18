@@ -847,7 +847,7 @@ section > *:not(.container) {
   margin-left: .2em;
   font-size: .72em;
   vertical-align: super;
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 .markdown-content a:not(.btn-primary):not(.btn-secondary) {
