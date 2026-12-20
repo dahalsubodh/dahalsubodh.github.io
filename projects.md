@@ -3,7 +3,7 @@ title: Projects
 layout: default
 ---
 
-<h2 class="section-title">Projects Conducted</h2>
+<h2 class="section-title">Selected work</h2>
 
 <!-- ================= PROJECT 1 ================= -->
 <div class="edu-entry">

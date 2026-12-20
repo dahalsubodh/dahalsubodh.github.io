@@ -41,8 +41,8 @@ title: Home
 
 <!-- ================= Research Highlight Timeline ================= -->
 <section class="research-highlight">
-  <div class="section-label">Scholarly Record</div>
-  <h2 class="section-title">Research Milestones</h2>
+  <div class="section-label">Writing and Speaking</div>
+  <h2 class="section-title">Ideas in conversation</h2>
   <div class="timeline">
     <div class="timeline-item">
       <div class="timeline-marker"></div>
@@ -105,7 +105,7 @@ title: Home
 <!-- ================= Research Trajectory ================= -->
 <section class="research-highlight">
   <div class="section-label">Past Projects</div>
-  <h2 class="section-title">Projects Conducted</h2>
+  <h2 class="section-title">Selected work</h2>
 
   <div class="in-progress-grid">
 
